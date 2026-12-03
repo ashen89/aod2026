@@ -1,3 +1,3 @@
-﻿using aoc2026.Day2;
+﻿using aoc2026.Day3;
 
-FulminatingFarmland.Run();
+FoggyForest.Run();
