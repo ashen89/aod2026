@@ -5,7 +5,7 @@ public static class FoggyForest
     public static void Run()
     {
 
-        string filePath = Path.Combine(AppContext.BaseDirectory, "Day3", "input.txt");
+        string filePath = Path.Combine(AppContext.BaseDirectory, "Day3_Part1", "input.txt");
 
         var forest = File.ReadLines(filePath).ToList();
 

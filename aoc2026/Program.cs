@@ -1,3 +1,3 @@
 ﻿using aoc2026.Day3;
 
-FoggyForest.Run();
+FoggyForestPart2.Run();
