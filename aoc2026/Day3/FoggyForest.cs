@@ -1,14 +1,14 @@
-﻿namespace aoc2026.Day3;
+﻿namespace aoc2026.Day3_Part1;
 
-public static class FoggyForestPart2
+public static class FoggyForest
 {
     public static void Run()
     {
-
-        string filePath = Path.Combine(AppContext.BaseDirectory, "Day3_Part2", "input.txt");
+        string filePath = Path.Combine(AppContext.BaseDirectory, "Day3", "input.txt");
 
         var forest = File.ReadLines(filePath).ToList();
 
+        //---------------------------First Part---------------------------------------------------
         var list = new Dictionary<int, Dictionary<int, List<int>>>();
         for (int i = 0; i < forest.Count; i++)
         {
@@ -45,6 +45,9 @@ public static class FoggyForestPart2
                 }
             }
         }
+        Console.WriteLine(count);
+
+        //---------------------------Second Part-------------------------------------------------
 
         var notAlignMap = new Dictionary<int, List<List<int>>>();
 
