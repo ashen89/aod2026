@@ -7,7 +7,16 @@ public static class PerilousPier
         string filePath = Path.Combine(AppContext.BaseDirectory, "Day4", "input.txt");
 
         var instructions = File.ReadLines(filePath).ToList();
+        var partTwoInstuctions = string.Concat(instructions); ;
 
+        //Part 1
+        Console.WriteLine(calculate(instructions));
+        //Part 2
+        Console.WriteLine(calculate([string.Concat(partTwoInstuctions)]));
+    }
+
+    private static int calculate(List<string> instructions)
+    {
         int totalCount = 0;
 
         foreach (var ins in instructions)
@@ -47,6 +56,6 @@ public static class PerilousPier
             totalCount += startingPoint;
         }
 
-        Console.WriteLine(totalCount);
+        return totalCount;
     }
 }
